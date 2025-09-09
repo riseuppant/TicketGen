@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generate Tickets</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 50px; }
+    h2 { margin-bottom: 20px; }
+    label { display: block; margin-top: 10px; }
+    input, select { padding: 8px; width: 200px; margin-top: 5px; }
+    button { margin-top: 20px; padding: 10px 20px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h2>Generate Tickets</h2>
+  <form action="/generate" method="POST">
+    <label>Session:</label>
+    <select name="session" required>
+      <option value="1">Session 1</option>
+      <option value="2">Session 2</option>
+    </select>
+
+    <label>Quantity:</label>
+    <input type="number" name="quantity" min="1" required>
+
+    <button type="submit">Generate Tickets</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[
+  {
+    "session": "session2",
+    "quantity": 1,
+    "tickets": [
+      {
+        "ticketID": "T7S225001",
+        "price": 800,
+        "file": "/tickets/T7S225001.svg"
+      }
+    ]
+  }
+]
